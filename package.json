@@ -1,0 +1,22 @@
+{
+  "name": "tsrp-bot",
+  "version": "1.0.0",
+  "description": "Texas State Roleplay utility bot - ERLC comms enforcement, priorities, auto VCs, RTO management",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "@discordjs/voice": "^0.18.0",
+    "@discordjs/opus": "^0.10.0",
+    "libsodium-wrappers": "^0.7.15",
+    "dotenv": "^16.4.5",
+    "undici": "^6.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
